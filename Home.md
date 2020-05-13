@@ -1,6 +1,4 @@
-# Module wordpress
-
-## Class WordPress
+# Class WordPress
 This class opens a chrome window and use it for automating post on a WordPress site.
 Automate WordPress Block Editor. Blocks that can be used are: Heading, Paragraph, Image, List and Custom HTML.
 Each block can be customized.
