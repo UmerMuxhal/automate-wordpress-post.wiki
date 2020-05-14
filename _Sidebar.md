@@ -1,9 +1,7 @@
-# Functions
+# Index
 ## [Site and Browser](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Site-and-Browser)
-
 * [Login](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Site-and-Browser#login)
 * [Posts](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Site-and-Browser#posts)
-
 * [Maximize](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Site-and-Browser#maximize)
 * [Close](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Site-and-Browser#close)
 
