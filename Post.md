@@ -1,4 +1,3 @@
-# Post
 Add new post on WordPress site. Following tasks can be performed:
 
 ## New Post
