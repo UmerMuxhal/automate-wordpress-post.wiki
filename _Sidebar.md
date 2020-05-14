@@ -5,8 +5,6 @@ wp_login
 
 open_page_posts
 
-post_content_use_default_editor
-
 maximize_window
 
 close
@@ -41,6 +39,8 @@ post_update
 post_switch_to_draft
 
 post_url
+
+post_content_use_default_editor
 
 ## Add Block
 post_content_block_heading
