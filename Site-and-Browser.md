@@ -37,7 +37,7 @@ Maximize Chrome window.
 `maximize_window()`
 
 ### Example
-wp.maximize_window()
+`wp.maximize_window()`
 
 
 ## Close
@@ -47,4 +47,4 @@ Close Chrome window.
 
 ### Example
 
-wp.close()
+`wp.close()`
