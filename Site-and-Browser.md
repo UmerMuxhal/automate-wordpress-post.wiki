@@ -25,6 +25,7 @@ Open All Posts Page.
 
 ### Example
 `wp.open_page_posts()`
+***
 
 
 
