@@ -1,13 +1,13 @@
 # Functions
 ## [Site and Browser](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Site-and-Browser)
 
-wp_login
+[Login](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Site-and-Browser#login)
 
-open_page_posts
+[Posts](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Site-and-Browser#posts)
 
-maximize_window
+[Maximize](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Site-and-Browser#maximize)
 
-close
+[Close](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Site-and-Browser#close)
 
 ## Post
 post_new
