@@ -1,5 +1,5 @@
 # Functions
-## WordPress Site and Browser Functions
+## [Site and Browser](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Site-and-Browser)
 
 wp_login
 
