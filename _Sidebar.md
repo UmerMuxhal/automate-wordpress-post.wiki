@@ -7,8 +7,6 @@ open_page_posts
 
 post_content_use_default_editor
 
-paste_in_browser
-
 maximize_window
 
 close
@@ -98,6 +96,9 @@ send_text_in_browser
 get_errors
 
 ## Other Functions
+
+paste_in_browser
+
 read_html
 
 docx_to_html
