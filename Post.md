@@ -60,16 +60,16 @@ Configure Post Status Settings.
 `post_status(visibility='public', password=None, stick_top=False, pending_review=False)`
 
 ### Type
-:type visibility: str
-:type password: str
-:type stick_top: bool
-:type pending_review: bool
+* :type visibility: str
+* :type password: str
+* :type stick_top: bool
+* :type pending_review: bool
 
 ### Description
-:param visibility: Visibility of Post. Allowed: ['public', 'private, 'password'] (optional)
-:param password: Password for post if visibility set to password protected.
-:param stick_top: True to stick post on top on the blog page. (optional)
-:param pending_review: True to add post in pending
+* :param visibility: Visibility of Post. Allowed: ['public', 'private, 'password'] (optional)
+* :param password: Password for post if visibility set to password protected.
+* :param stick_top: True to stick post on top on the blog page. (optional)
+* :param pending_review: True to add post in pending
 
 ### Example
 Public post
