@@ -45,5 +45,5 @@
 * [Open Block Setting](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#open-block-setting)
 
 ## [Other](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Other)
-[Html File](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Other#html-file)
-[Docx File](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Other#docx-file)
+* [Html File](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Other#html-file)
+* [Docx File](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Other#docx-file)
