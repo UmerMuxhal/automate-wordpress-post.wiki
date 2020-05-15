@@ -22,17 +22,13 @@
 * [Url](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Post#url)
 * [Open Document Setting](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Post#open-document-setting)
 
-## Add Block
-post_content_block_heading
-
-post_content_block_paragraph
-
-post_content_block_image
-
-post_content_block_list
-
-post_content_block_html
-post_content_from_file
+## [Block](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block)
+* [Heading](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block#heading)
+* [Paragraph](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block#paragraph)
+* [Image](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block#image)
+* [List](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block#list)
+* [Html](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block#html)
+* [Docx/Html File](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block#docxhtml-file)
 
 ## Block Setting
 post_content_block_setting_open
