@@ -30,6 +30,9 @@
 * [Html](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block#html)
 * [Docx/Html File](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block#docxhtml-file)
 
+## [Task Status](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Task-Status)
+* [Errors](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Task-Status#errors)
+
 ## [Block Setting](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting)
 * [Heading](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#heading)
 * [Color](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#color)
@@ -41,29 +44,6 @@
 * [Text Align](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#text-align)
 * [Open Block Setting](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#open-block-setting)
 
-## [Task Status](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Task-Status)
-* [Errors](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Task-Status#errors)
-
-## Mouse Functions
-click_exists_by_xpath
-
-click_exists_by_xpath_elements
-
-## Keyboard Functions
-send_backspace_by_xpath
-
-send_keys_select_all
-
-send_text_exists_by_id
-
-send_text_exists_by_xpath
-
-send_text_in_browser
-
-## Other Functions
-
-paste_in_browser
-
-read_html
-
-docx_to_html
+## [Other](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Other)
+[Html File](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Other#html-file)
+[Docx File](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Other#docx-file)
