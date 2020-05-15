@@ -33,26 +33,24 @@
 ## [Task Status](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Task-Status)
 * [Errors](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Task-Status#errors)
 
-## Block Setting
-post_content_block_setting_open
+## [Block Setting](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting)
+[Open Block Setting](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#open-block-setting)
 
-post_content_block_setting_heading
+[Heading](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#heading)
 
-post_content_block_setting_color
+[Color](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#color)
 
-post_content_block_setting_image
+[Image](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#image)
 
-post_content_block_setting_image_align
+[Image Align](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#image-align)
 
-post_content_block_setting_image_style
+[Image Border](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#image-border)
 
-post_content_block_setting_ordered_list
+[List](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#list)
 
-post_content_block_setting_text
+[Text](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#text)
 
-post_content_block_setting_text_align
-
-post_content_block_edit_as_html
+[Text Align](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#text-align)
 
 ## Mouse Functions
 click_exists_by_xpath
