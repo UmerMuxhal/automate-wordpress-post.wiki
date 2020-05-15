@@ -43,10 +43,10 @@ Set Post Title.
 `post_title(title)`
 
 ### Type
-:type title: str
+* :type title: str
 
 ### Description
-:param title: title of the post
+* :param title: title of the post
 
 ### Example
 `wp.post_title("Post Title")`
