@@ -20,7 +20,7 @@
 * [Update](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Post#update)
 * [Switch to Draft](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Post#switch-to-draft)
 * [Url](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Post#url)
-* [Document Setting](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Post#document-setting)
+* [Open Document Setting](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Post#open-document-setting)
 
 ## Add Block
 post_content_block_heading
