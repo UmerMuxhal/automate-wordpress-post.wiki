@@ -68,21 +68,6 @@ Set image block style.
 `wp.post_content_block_setting_image("Image 1", "full", 500, 500, 75%)`
 
 
-## Image Border
-Set style for Image Border.
-
-`post_content_block_setting_image_border(round_shape=False)`
-
-### Type
-* :type round_shape: bool
-
-### Description
-* :param round_shape: True, to set round borders. (default=False)
-
-### Example
-`wp.post_content_block_setting_image_border(True)`
-
-
 ## Image Align
 Set Image Border's style.
 
@@ -98,6 +83,21 @@ Set Image Border's style.
 `wp.post_content_block_setting_image_align("center")`
 
 ***
+
+
+## Image Border
+Set style for Image Border.
+
+`post_content_block_setting_image_border(round_shape=False)`
+
+### Type
+* :type round_shape: bool
+
+### Description
+* :param round_shape: True, to set round borders. (default=False)
+
+### Example
+`wp.post_content_block_setting_image_border(True)`
 
 
 ## List
