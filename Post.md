@@ -24,7 +24,7 @@ Add new post on WordPress site.
 ### Example
 Post with just a title
 
-`wp.post_new("Post Title", "Technology", "tech", "featured", "This is excerpt for this post")`
+`wp.post_new("Post Title")`
 
 Post with title, category, tag, featured image and excerpt
 
