@@ -31,5 +31,7 @@
 * [Html](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block#html)
 * [Docx/Html File](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block#docxhtml-file)
 
+## [Block Setting](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting)
+
 ## [Task Status](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Task-Status)
 * [Errors](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Task-Status#errors)
