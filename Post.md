@@ -252,8 +252,8 @@ Set Post Url. Applicable after publishing post.
 ***
 
 
-## Document Setting
-Switch to DOCUMENT SETTING Panel on the right.
+## Open Document Setting
+Open or switch to DOCUMENT SETTING Panel on the right.
 
 `post_document_setting_open()`
 
