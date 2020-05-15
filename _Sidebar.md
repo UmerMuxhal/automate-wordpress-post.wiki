@@ -35,3 +35,5 @@
 * [Errors](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Task-Status#errors)
 
 ## [Block Setting](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting)
+
+## [Other](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Other)
