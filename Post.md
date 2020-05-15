@@ -165,10 +165,99 @@ Configure Discussion settings for post.
 * :type traceback: bool
 
 ### Description
-* :param comments: False to Disable comments on post.
-* :param traceback: False to Disable pingbacks & trackbacks.
+* :param comments: False to Disable comments on post. (Default = True)
+* :param traceback: False to Disable pingbacks & trackbacks. (Default = True)
 
 ### Example
 `wp.post_discussion(False, False)`
+
+***
+
+
+## Format
+Set Post Format.
+
+`post_format(formatting='standard')`
+
+### Type
+* :type formatting: str
+
+### Description
+* :param formatting: Post display format. Allowed: ['standard', 'gallery', 'link', 'quote', 'video', 'audio']
+
+### Example
+`wp.post_format('gallery')`
+
+***
+
+
+## Save Draft
+Save Post as Draft.
+
+`post_save_draft()`
+
+### Example
+`wp.post_save_draft()`
+
+***
+
+
+## Publish
+Publish Post.
+
+`post_publish()`
+
+### Example
+`wp.post_publish()`
+
+***
+
+
+## Update
+Update Post.
+
+`post_update()`
+
+### Example
+`wp.post_update()`
+
+***
+
+
+## Switch to Draft
+Switch Post from Published to Draft.
+
+`post_switch_to_draft()`
+
+### Example
+`wp.post_switch_to_draft()`
+
+***
+
+
+## Url
+Set Post Url. Applicable after publishing post.
+
+`post_url(url)`
+
+### Type
+* :type url: str
+
+### Description
+* :param url: title of the post
+
+### Example
+`wp.post_url('post-url-here')`
+
+***
+
+
+## Document Setting
+Switch to DOCUMENT SETTING Panel on the right.
+
+`post_document_setting_open()`
+
+### Example
+`wp.post_document_setting_open()`
 
 ***
