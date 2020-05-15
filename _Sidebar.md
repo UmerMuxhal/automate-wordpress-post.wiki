@@ -1,6 +1,7 @@
 # [Index](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Index)
 
 ## [Site and Browser](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Site-and-Browser)
+* [Start](https://github.com/UmerMuxhal/automate-wordpress-post/wiki#constructor)
 * [Login](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Site-and-Browser#login)
 * [Posts](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Site-and-Browser#posts)
 * [Maximize](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Site-and-Browser#maximize)
