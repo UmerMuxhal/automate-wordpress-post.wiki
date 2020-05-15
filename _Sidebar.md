@@ -1,4 +1,5 @@
-# Index
+# [Index](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Index)
+
 ## [Site and Browser](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Site-and-Browser)
 * [Login](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Site-and-Browser#login)
 * [Posts](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Site-and-Browser#posts)
@@ -32,48 +33,3 @@
 
 ## [Task Status](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Task-Status)
 * [Errors](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Task-Status#errors)
-
-## Block Setting
-post_content_block_setting_open
-
-post_content_block_setting_heading
-
-post_content_block_setting_color
-
-post_content_block_setting_image
-
-post_content_block_setting_image_align
-
-post_content_block_setting_image_style
-
-post_content_block_setting_ordered_list
-
-post_content_block_setting_text
-
-post_content_block_setting_text_align
-
-post_content_block_edit_as_html
-
-## Mouse Functions
-click_exists_by_xpath
-
-click_exists_by_xpath_elements
-
-## Keyboard Functions
-send_backspace_by_xpath
-
-send_keys_select_all
-
-send_text_exists_by_id
-
-send_text_exists_by_xpath
-
-send_text_in_browser
-
-## Other Functions
-
-paste_in_browser
-
-read_html
-
-docx_to_html
