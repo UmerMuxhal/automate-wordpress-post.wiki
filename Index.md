@@ -30,27 +30,19 @@
 * [Html](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block#html)
 * [Docx/Html File](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block#docxhtml-file)
 
+## [Block Setting](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting)
+* [Heading](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#heading)
+* [Color](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#color)
+* [Image](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#image)
+* [Image Align](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#image-align)
+* [Image Border](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#image-border)
+* [List](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#list)
+* [Text](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#text)
+* [Text Align](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#text-align)
+* [Open Block Setting](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#open-block-setting)
+
 ## [Task Status](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Task-Status)
 * [Errors](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Task-Status#errors)
-
-## [Block Setting](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting)
-[Open Block Setting](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#open-block-setting)
-
-[Heading](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#heading)
-
-[Color](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#color)
-
-[Image](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#image)
-
-[Image Align](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#image-align)
-
-[Image Border](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#image-border)
-
-[List](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#list)
-
-[Text](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#text)
-
-[Text Align](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block-Setting#text-align)
 
 ## Mouse Functions
 click_exists_by_xpath
