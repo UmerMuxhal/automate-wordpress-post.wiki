@@ -30,6 +30,9 @@
 * [Html](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block#html)
 * [Docx/Html File](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block#docxhtml-file)
 
+## [Task Status](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Task-Status)
+* [Errors](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Task-Status#errors)
+
 ## Block Setting
 post_content_block_setting_open
 
@@ -66,10 +69,6 @@ send_text_exists_by_id
 send_text_exists_by_xpath
 
 send_text_in_browser
-
-## Task Status
-
-get_errors
 
 ## Other Functions
 
