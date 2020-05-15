@@ -1,0 +1,79 @@
+# Index
+## [Site and Browser](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Site-and-Browser)
+* [Login](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Site-and-Browser#login)
+* [Posts](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Site-and-Browser#posts)
+* [Maximize](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Site-and-Browser#maximize)
+* [Close](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Site-and-Browser#close)
+
+## [Post](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Post)
+* [New Post](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Post#new-post)
+* [Title](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Post#title)
+* [Status](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Post#status)
+* [Category](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Post#category)
+* [Tag](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Post#tag)
+* [Featured Image](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Post#featured-image)
+* [Excerpt](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Post#excerpt)
+* [Discussion](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Post#discussion)
+* [Format](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Post#format)
+* [Save Draft](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Post#save-draft)
+* [Publish](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Post#publish)
+* [Update](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Post#update)
+* [Switch to Draft](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Post#switch-to-draft)
+* [Url](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Post#url)
+* [Open Document Setting](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Post#open-document-setting)
+
+## [Block](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block)
+* [Heading](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block#heading)
+* [Paragraph](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block#paragraph)
+* [Image](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block#image)
+* [List](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block#list)
+* [Html](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block#html)
+* [Docx/Html File](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Block#docxhtml-file)
+
+## [Task Status](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Task-Status)
+* [Errors](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Task-Status#errors)
+
+## Block Setting
+post_content_block_setting_open
+
+post_content_block_setting_heading
+
+post_content_block_setting_color
+
+post_content_block_setting_image
+
+post_content_block_setting_image_align
+
+post_content_block_setting_image_style
+
+post_content_block_setting_ordered_list
+
+post_content_block_setting_text
+
+post_content_block_setting_text_align
+
+post_content_block_edit_as_html
+
+## Mouse Functions
+click_exists_by_xpath
+
+click_exists_by_xpath_elements
+
+## Keyboard Functions
+send_backspace_by_xpath
+
+send_keys_select_all
+
+send_text_exists_by_id
+
+send_text_exists_by_xpath
+
+send_text_in_browser
+
+## Other Functions
+
+paste_in_browser
+
+read_html
+
+docx_to_html
