@@ -72,7 +72,7 @@ Each block can be customized.
 Add post using docx file or html file.
 
 ## Constructor
-Creates a new instance of chrome for a WordPress site
+Creates a new instance of chrome for a WordPress site.
 
 `class WordPress(site_url, login_url, chrome_driver_path, sleep_time=2, user_agent=False)`
 ### Type
