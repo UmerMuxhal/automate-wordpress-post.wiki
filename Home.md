@@ -84,8 +84,8 @@ Creates a new instance of chrome for a WordPress site.
 ### Description
 * :param site_url: Home address of WordPress site.
 * :param login_url: Login address of WordPress site.
-* :param chrome_driver_path: Path of chrome webdriver for selenium
-* :param sleep_time: Wait time (seconds) between execution of different tasks (default is 2)
-* :param user_agent: Use random User-Agent for chrome (default is False)
+* :param chrome_driver_path: Path of chrome webdriver for selenium.
+* :param sleep_time: Wait time (seconds) between execution of different tasks. (default is 2)
+* :param user_agent: Use random User-Agent for chrome. (default is False)
 ### Example
 wp = WordPress('mysite.com', 'mysite.com/wp-admin', 'path-to-chromedriver', 3, True)
