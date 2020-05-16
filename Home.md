@@ -1,5 +1,5 @@
 ## Install
-Use the package manager [pip](https://pip.pypa.io/en/stable/) to install Automate-WordPress-Post.
+Use the package manager [pip](https://pypi.org/project/automateWordPressPost/0.1/) to install Automate-WordPress-Post.
 
 ```bash
 pip install automateWordPressPost
