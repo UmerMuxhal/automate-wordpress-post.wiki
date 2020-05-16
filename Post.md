@@ -46,7 +46,7 @@ Set Post Title.
 * :type title: str
 
 ### Description
-* :param title: title of the post
+* :param title: title of the post.
 
 ### Example
 `wp.post_title("Post Title")`
@@ -69,7 +69,7 @@ Configure Post Status Settings.
 * :param visibility: Visibility of Post. Allowed: ['public', 'private, 'password'] (optional)
 * :param password: Password for post if visibility set to password protected.
 * :param stick_top: True to stick post on top on the blog page. (optional)
-* :param pending_review: True to add post in pending
+* :param pending_review: True to add post in pending.
 
 ### Example
 Public post
@@ -96,7 +96,7 @@ Choose category if category name exists otherwise create new category.
 * :type category: str
 
 ### Description
-* :param category: Post category name
+* :param category: Post category name.
 
 ### Example
 `wp.post_category("category-name")`
@@ -113,7 +113,7 @@ Choose tag if tag name exists otherwise create new tag.
 * :type tag: str
 
 ### Description
-* :param tag: tag name of the post
+* :param tag: tag name of the post.
 
 ### Example
 `wp.post_tag("tag-name")`
@@ -165,28 +165,11 @@ Configure Discussion settings for post.
 * :type traceback: bool
 
 ### Description
-* :param comments: False to Disable comments on post. (Default = True)
-* :param traceback: False to Disable pingbacks & trackbacks. (Default = True)
+* :param comments: False to Disable comments on post. (Default is True)
+* :param traceback: False to Disable pingbacks & trackbacks. (Default is True)
 
 ### Example
 `wp.post_discussion(False, False)`
-
-***
-
-
-## Format
-Set Post Format.
-
-`post_format(formatting='standard')`
-
-### Type
-* :type formatting: str
-
-### Description
-* :param formatting: Post display format. Allowed: ['standard', 'gallery', 'link', 'quote', 'video', 'audio']
-
-### Example
-`wp.post_format('gallery')`
 
 ***
 
@@ -244,10 +227,27 @@ Set Post Url. Applicable after publishing post.
 * :type url: str
 
 ### Description
-* :param url: title of the post
+* :param url: url of the post.
 
 ### Example
 `wp.post_url('post-url-here')`
+
+***
+
+
+## Format
+Set Post Format.
+
+`post_format(formatting='standard')`
+
+### Type
+* :type formatting: str
+
+### Description
+* :param formatting: Post display format. Allowed: ['standard', 'gallery', 'link', 'quote', 'video', 'audio']
+
+### Example
+`wp.post_format('gallery')`
 
 ***
 
