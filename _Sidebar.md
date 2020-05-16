@@ -1,4 +1,8 @@
 # [Index](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Index)
+## [Start Here](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Install-and-Usage)
+* [Install](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Install-and-Usage#install)
+* [Usage](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Install-and-Usage#usage)
+* [Sample](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Install-and-Usage#sample)
 
 ## [Site and Browser](https://github.com/UmerMuxhal/automate-wordpress-post/wiki/Site-and-Browser)
 * [Initialize](https://github.com/UmerMuxhal/automate-wordpress-post/wiki#constructor)
