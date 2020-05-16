@@ -45,7 +45,7 @@ paragraph = "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiu
 wp.post_content_block_paragraph(paragraph, 'right', None, 10, False, '#1bbafe', '#00a337')
 
 # Add an image block
-wp.post_content_block_image("tech", "tech", None, 'center', True, alt, "full", 400, 400, 100)
+wp.post_content_block_image("tech", "caption", None, 'center', True, "alt-text", "full", 400, 400, 75)
 
 # Add a list block
 wp.post_content_block_list(paragraph)
