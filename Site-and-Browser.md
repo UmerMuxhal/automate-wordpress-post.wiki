@@ -11,8 +11,8 @@ Login to WordPress site.
 * :type password: str
 
 ### Description
-* :param email: email or username of WordPress User
-* :param password: password of WordPress User
+* :param email: email or username of WordPress User.
+* :param password: password of WordPress User.
 
 ### Example
 `wp.wp_login('admin@mysite.com', 'password')`
@@ -30,7 +30,7 @@ Open All Posts Page.
 
 
 # Browser
-Functions for chrome browser
+Functions for chrome browser:
 
 ## Maximize
 Maximize Chrome window.
